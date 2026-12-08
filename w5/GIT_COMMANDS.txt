@@ -1,0 +1,1 @@
+git add diagrams/05-* db README.md && git commit -m "5-жұмыс: деректер қоры және архитектура" && git push
