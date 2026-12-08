@@ -1,0 +1,4 @@
+git add . && git commit -m "3-жұмыс: Activity диаграммасы" && git push
+# Репозиторий ашу: GitHub -> New repository -> diploma-college-journal -> Public + Add README
+# git clone <сілтеме>, файлдарды ішіне көшіріңіз. Сілтемені n.altynali@aues.kz поштасына жіберіңіз
+# (тақырып: "APPP 3229-8-Lab" немесе "BKTZh 3229-8-Lab", мәтінде тек сілтеме)
